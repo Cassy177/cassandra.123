@@ -1,0 +1,302 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    color: rgb(236, 45, 141);
+    background-size: contain;
+    background-position: center;
+    animation: 15s infinite;
+    
+    
+}
+#home {
+background: url("butterfly.1.jpg");
+background-size: contain;
+background-position: center;
+}
+
+#about {
+background: url("butterfly.4.jpg");
+background-size: contain;
+background-position: center;}
+
+#contact{
+background: url("butterfly.3.jpg");
+background-size: cover;
+background-position: center;
+}
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+
+    background: linear-gradient(to right, #cf2e7f, #eb73af);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    display: flex;
+    gap: 50px;
+}
+
+nav ul li {
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    position: relative;
+    padding: 10px 0;
+    transition: 0.3s;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: rgb(248, 245, 247);
+    left: 0;
+    bottom: -5px;
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+nav a:active {
+    transform: scale(0.9);
+}
+
+.logo {
+    color: white;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px;
+}
+
+.content{
+     font-size: 20px;
+    color: rgb(245, 236, 241);
+}
+
+.content h1 {
+    font-size: 90px;
+    color: rgb(235, 58, 176);
+}
+
+.content h3 {
+    font-size: 25px;
+    color: rgb(246, 238, 244);
+}
+
+.buttons {
+    margin-top: 40px;
+}
+
+.btn1 {
+    background: pink;
+    padding: 20px 30px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn1:hover {
+    background: #ff4da6;
+    transform: scale(1.05);
+}
+
+.btn2 {
+    background: transparent;
+    border: 1px solid pink;
+    color: pink;
+    padding: 20px 30px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn2:hover {
+    background: pink;
+    color: black;
+    transform: scale(1.05);
+}
+
+.socials {
+    margin-top: 40px;
+    font-size: 20px;
+    display: flex;
+    gap: 15px;
+}
+
+.socials i {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.socials i:hover {
+    color: rgb(243, 113, 178);
+    transform: scale(1.2);
+}
+
+.image img {
+    width: 530px;
+    border-radius: 30px;
+    background: transparent;
+    box-shadow: #cf2e7f;
+   
+}
+
+.about {
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 60px;
+    gap: 80px;
+}
+    
+.about-img img {
+    width: 500px;
+    border-radius: 10px;
+}
+
+.about-content h2 {
+    color: rgb(227, 38, 180);
+    margin-bottom: 30px;
+    font-size: 50px;
+    text-align: left;
+    justify-content: space-between;
+}
+
+.about-box {
+    background: #1a1a1a;
+    padding: 15px;
+    border-radius: 30px;
+    color: #ccc;
+    text-align: justify;
+     margin-bottom: 20px;
+
+}
+
+.about-box p {
+    margin-bottom: 20px;
+}
+
+.cv-btn {
+    margin-top: 20px;
+    background: rgb(235, 92, 164);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cv-btn:hover {
+    background: #f163aa;
+    transform: scale(1.05);
+}
+
+.projects {
+    padding: 25px;
+    text-align: justify;
+    color: black;
+    font-size: 20px;
+}
+
+.projects h2 {
+    color: rgb(242, 6, 112);
+    font-size: 40px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.projects p {
+    font-size: 14px;
+    color: #f5f0f4;
+    margin-bottom: 20px;
+}
+
+.project-container {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: #0d0a0c;
+    padding: 8px;
+    width: 220px; 
+    border-radius: 10px;
+    transition: 0.3s;
+    color: rgb(247, 29, 116);
+    text-align: justify;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 15px rgb(235, 6, 155);
+}
+
+.card img {
+    width: 100%; 
+    height: 140px; 
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.card h3 {
+    font-size: 17px;
+}
+
+.card p {
+    font-size: 13px;
+}
+
+.card a {
+    color: rgb(233, 155, 194);
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.contact-info {
+    text-align: right;
+    padding: 20px;
+    justify-content: space-between;
+}
+
+section {
+    padding: 30px;
+    margin: 3px;
+    border: 1px solid #f50284}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #130f12;
+    color: #aaa;
+}
